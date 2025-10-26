@@ -1,4 +1,4 @@
-# CS4A_Content-Based-Filtering_Recommender-Systems-Comparison-Activity
+# CS4A_Recommender-Systems-Comparison-Activity
 
 ## Content-Based Filtering Recommender System
 
