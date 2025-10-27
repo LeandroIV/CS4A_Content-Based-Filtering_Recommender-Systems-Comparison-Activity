@@ -158,7 +158,7 @@ def run(csv_path: str, seed: str, top_k: int) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Content-Based Filtering Recommender for Netflix Titles")
-    parser.add_argument("--csv", dest="csv_path", default=os.path.join(os.path.dirname(__file__), "Gica, Leandro IV O. - netflix_titles.csv"), help="Path to the Netflix titles CSV")
+    parser.add_argument("--csv", dest="csv_path", default=os.path.join(os.path.dirname(__file__), "netflix_titles.csv"), help="Path to the Netflix titles CSV")
     parser.add_argument("--seed", dest="seed", default=None, help="Seed title to search similar items for (if omitted, you will be prompted)")
     parser.add_argument("--top", dest="top", type=int, default=10, help="Number of similar items to return")
     args = parser.parse_args()

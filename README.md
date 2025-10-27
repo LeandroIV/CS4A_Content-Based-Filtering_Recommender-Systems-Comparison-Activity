@@ -19,6 +19,7 @@ What it does:
 ### Files
 - `Gica, Leandro IV O. - netflix_titles.csv` — dataset of Netflix titles
 - `recommender.py` — script to build vectors and print recommendations
+- `Rule-based_recommender.py` — simple rule-based recommendations (two rules)
 - `requirements.txt` — Python dependencies
 
 ## How to run
@@ -29,7 +30,7 @@ What it does:
 pip install -r requirements.txt
 ```
 
-2) Run the recommender (example seeds):
+2) Run the content-based recommender (example seeds):
 
 ```powershell
 # Top 10 similar to "Zodiac"
@@ -58,6 +59,23 @@ python recommender.py
 # ... top 10 results printed ...
 # Search again? [y/N]: n
 ```
+
+## Rule-Based Recommender System
+
+This script demonstrates two simple rule-based filters using the same Netflix titles data:
+
+- Rule 1: Top 10 most recently added Movies with ratings in {PG-13, TV-MA}
+- Rule 2: Top 10 most recently added TV Shows that include "International TV Shows" in their listed_in genres
+
+### Run (rule-based)
+
+```powershell
+python Rule-based_recommender.py
+```
+
+Notes:
+- The script expects a file named `netflix_titles.csv` by default (see `file_path` constant at the top). If your dataset is named differently (e.g., `Gica, Leandro IV O. - netflix_titles.csv`), either rename it to `netflix_titles.csv` or update the `file_path` value in `Rule-based_recommender.py`.
+- Output shows two lists: Top 10 Movies (Rule 1) and Top 10 TV Shows (Rule 2).
 
 ## Sample outputs (Top 10)
 
